@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="180" viewBox="0 0 630 180">
+<style>text{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+.p{animation:p 12s ease-out infinite backwards;transform-box:fill-box;transform-origin:center}
+@keyframes p{0%{opacity:0;transform:scale(.3)}5%,92%{opacity:1;transform:scale(1)}96%,100%{opacity:0;transform:scale(.3)}}
+@media (prefers-reduced-motion:reduce){.p{animation:none}}</style>
+<rect x="1" y="1" width="628" height="178" rx="18" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
+<text x="28" y="50" font-size="28" fill="#1E0B0C" >msila HOSTEL</text><text x="28" y="90" font-size="19" fill="#7A5E5A" >Hostel project with a database</text><text x="600" y="139" font-size="17" fill="#E1141A" class="p" style="animation-delay:0.60s" text-anchor="end">#database</text></svg>

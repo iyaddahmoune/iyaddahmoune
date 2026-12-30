@@ -1,0 +1,22 @@
+{
+  "username": "iyaddahmoune",
+  "name": "IYAD",
+  "role": "Software developer and founder",
+  "location": "Paris, France",
+  "about": [
+    {"msg": "build: OOCTA Q1, a medical queue system", "date": "today"},
+    {"msg": "learn: full-stack, UI/UX, database design", "date": "this week"},
+    {"msg": "ship: msila HOSTEL on GitHub + database", "date": "milestone"},
+    {"msg": "init: start publishing my work on GitHub", "date": "Nov 2026"}
+  ],
+  "stack": ["Software engineering", "Full-stack", "UI/UX design", "Product design", "Database architecture", "Entrepreneurship"],
+  "projects": [
+    {"repo": "oocta", "title": "OOCTA Q1", "text": "Medical queue management system", "tags": ["health"]},
+    {"repo": "msila-hostel", "title": "msila HOSTEL", "text": "Hostel project with a database", "tags": ["database"]},
+    {"repo": "APL-GYM", "title": "APL GYM", "text": "Gym project", "tags": ["gym"]}
+  ],
+  "links": [
+    {"label": "GitHub", "url": "https://github.com/iyaddahmoune"},
+    {"label": "Email", "url": "mailto:iyaddahmoune771@gmail.com"}
+  ]
+}
