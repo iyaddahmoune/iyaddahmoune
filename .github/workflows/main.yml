@@ -1,0 +1,39 @@
+name: Profile cards
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Organize files
+        run: |
+          mkdir -p profile/cards
+          for f in config.json fetch.mjs render.mjs avatar.png; do
+            if [ -f "$f" ]; then mv -f "$f" profile/; fi
+          done
+          for f in *.svg; do
+            if [ -f "$f" ]; then mv -f "$f" profile/cards/; fi
+          done
+          echo '{"private":true,"type":"module","dependencies":{"sharp":"0.35.5"}}' > package.json
+          printf 'node_modules\nprofile/data\npreview.html\n' > .gitignore
+      - run: npm install --no-package-lock
+      - run: node profile/fetch.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: node profile/render.mjs
+      - name: Save changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || (git commit -m "Update profile cards" && git push)
